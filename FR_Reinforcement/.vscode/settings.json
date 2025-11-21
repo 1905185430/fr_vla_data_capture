@@ -1,0 +1,6 @@
+{
+    "python.analysis.extraPaths": [
+        "./stage_1/utils"
+    ],
+    "cmake.sourceDirectory": "D:/postgraduate/project/FR_Reinforcement/stage_1/fr5_description"
+}
